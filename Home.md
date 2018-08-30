@@ -36,4 +36,4 @@
 ## Logstash Installation
 * sudo apt-get update && sudo apt-get install logstash <br />
 Test Command: <br />
-sudo /usr/share/logstash/bin/logstash -e 'input {stdin{}} output{ stdout{}}' --path.settings /etc/logstash
+* sudo /usr/share/logstash/bin/logstash -e 'input {stdin{}} output{ stdout{}}' --path.settings /etc/logstash
