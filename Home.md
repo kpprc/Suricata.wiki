@@ -12,7 +12,7 @@
 * sudo apt-get install software-properties-common
 * sudo add-apt-repository ppa:webupd8team/java 
 * sudo apt-get update 
-* sudo apt-get install oracle-java8-installer
+* sudo apt-get install oracle-java8-installer 
 在/etc/profile檔案加上環境變數
 * export JAVA_HOME=/usr/lib/jvm/java-8-oracle 
 * export JRE_HOME=/usr/lib/jvm/java-8-oracle/jre
@@ -34,5 +34,5 @@
 * sudo systemctl start kibana.service
 
 ## Logstash Installation
-sudo apt-get update && sudo apt-get install logstash
-sudo /usr/share/logstash/bin/logstash -e 'input {stdin{}} output{ stdout{}}' --path.settings /etc/logstash
+* sudo apt-get update && sudo apt-get install logstash
+* sudo /usr/share/logstash/bin/logstash -e 'input {stdin{}} output{ stdout{}}' --path.settings /etc/logstash
