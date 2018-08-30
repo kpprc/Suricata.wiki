@@ -14,7 +14,25 @@
 * sudo apt-get update 
 * sudo apt-get install oracle-java8-installer
 在/etc/profile檔案加上環境變數
-
 * export JAVA_HOME=/usr/lib/jvm/java-8-oracle 
 * export JRE_HOME=/usr/lib/jvm/java-8-oracle/jre
 * sudo apt-get install oracle-java8-set-default 
+
+## Elasticsearch Installation
+* wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+* sudo apt-get install apt-transport-https
+* echo "deb https://artifacts.elastic.co/packages/6.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-6.x.list
+* sudo apt-get update && sudo apt-get install elasticsearch
+* sudo /bin/systemctl daemon-reload
+* sudo /bin/systemctl enable elasticsearch.service
+* sudo systemctl start elasticsearch.service 
+
+## Kibana Installation
+* sudo apt-get update && sudo apt-get install kibana
+* sudo /bin/systemctl daemon-reload
+* sudo /bin/systemctl enable kibana.service
+* sudo systemctl start kibana.service
+
+## Logstash Installation
+sudo apt-get update && sudo apt-get install logstash
+sudo /usr/share/logstash/bin/logstash -e 'input {stdin{}} output{ stdout{}}' --path.settings /etc/logstash
