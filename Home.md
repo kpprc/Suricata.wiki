@@ -34,5 +34,6 @@
 * sudo systemctl start kibana.service
 
 ## Logstash Installation
-* sudo apt-get update && sudo apt-get install logstash
-* sudo /usr/share/logstash/bin/logstash -e 'input {stdin{}} output{ stdout{}}' --path.settings /etc/logstash
+* sudo apt-get update && sudo apt-get install logstash <br />
+Test Command:
+sudo /usr/share/logstash/bin/logstash -e 'input {stdin{}} output{ stdout{}}' --path.settings /etc/logstash
